@@ -1,0 +1,6 @@
+{
+  "name": "Roman Colosseum 3D Studio",
+  "description": "Interactive 3D architectural viewer for your Blender .glb Roman Colosseum model with dynamic lighting, section cuts, quadrant cutaways, and studio inspection modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
