@@ -18,7 +18,7 @@ import {
   type ViewerConfig,
 } from './scene/types';
 
-const DEFAULT_MODEL_URL = '/models/colosseum.glb';
+const DEFAULT_MODEL_URL = `${import.meta.env.BASE_URL}models/colosseum.glb`;
 const DEFAULT_MODEL_NAME = 'Untitled.glb';
 
 export default function App() {
